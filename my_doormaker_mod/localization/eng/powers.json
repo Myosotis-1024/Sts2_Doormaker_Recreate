@@ -1,0 +1,8 @@
+{
+  "HUNGER_POWER.title": "Hunger",
+  "HUNGER_POWER.description": "Whenever you play a card, [gold]Exhaust[/gold] it.",
+  "GREED_POWER.title": "Greed",
+  "GREED_POWER.description": "Whenever you play a card, lose [blue]1[/blue] additional Energy.",
+  "GLARE_POWER.title": "Glare",
+  "GLARE_POWER.description": "You cannot draw additional cards this turn. Normal turn draw is unaffected."
+}

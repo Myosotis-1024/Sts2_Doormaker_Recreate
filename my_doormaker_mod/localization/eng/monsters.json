@@ -1,0 +1,8 @@
+{
+  "MY_DOORMAKER_BOSS.name": "Doormaker",
+  "MY_DOORMAKER_BOSS.moves.DOOR_GAIN_STRENGTH.title": "Fortify",
+  "MY_DOORMAKER_BOSS.moves.DOOR_ATTACK_25.title": "Slam",
+  "MY_DOORMAKER_BOSS.moves.DOOR_ATTACK_20_BLOCK_30.title": "Guard",
+  "MY_DOORMAKER_BOSS.moves.CREATOR_GAIN_STRENGTH_DEBUFF.title": "Curse",
+  "MY_DOORMAKER_BOSS.moves.CREATOR_ATTACK_32.title": "Crush"
+}

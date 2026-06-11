@@ -1,0 +1,38 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <!-- 必须使用 .NET 9，这是游戏所用的框架[reference:1][reference:2] -->
+    <TargetFramework>net9.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <RootNamespace>MyDoormakerBossMod</RootNamespace>
+    <AssemblyName>MyDoormakerBossMod</AssemblyName>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- 排除反编译参考代码，避免被 SDK 自动编入项目 -->
+    <Compile Remove="_decompiled\**" />
+    <None Include="_decompiled\**" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Reference Include="GodotSharp">
+      <HintPath>E:\SteamLibrary\steamapps\common\Slay the Spire 2\data_sts2_windows_x86_64\GodotSharp.dll</HintPath>
+    </Reference>
+
+    <!-- ★ 关键：告诉项目去哪找游戏的代码库 ★ -->
+    <Reference Include="StS2">
+      <!-- 请将下方路径修改为你的实际游戏路径，并确保最后指向 StS2.dll 文件 -->
+      <HintPath>E:\SteamLibrary\steamapps\common\Slay the Spire 2\data_sts2_windows_x86_64\sts2.dll</HintPath>
+    </Reference>
+
+    <!-- 引用 Godot 的核心库，这是处理游戏底层所必须的 -->
+    <Reference Include="0Harmony">
+      <HintPath>E:\SteamLibrary\steamapps\common\Slay the Spire 2\data_sts2_windows_x86_64\0Harmony.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+
+  <!-- 构建后将 DLL 复制到模组目录，供游戏加载 -->
+  <Target Name="DeployMod" AfterTargets="Build">
+    <Copy SourceFiles="$(TargetPath)" DestinationFolder="$(ProjectDir)MyDoormakerBossMod\" SkipUnchangedFiles="true" />
+  </Target>
+</Project>

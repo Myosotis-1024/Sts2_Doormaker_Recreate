@@ -1,0 +1,11 @@
+{
+  "id": "MyDoormakerBossMod",
+  "name": "My Doormaker Boss",
+  "author": "Myosotis Lynn",
+  "description": "Adds the MyDoormakerBoss custom boss encounter.",
+  "version": "1.0.0",
+  "has_dll": true,
+  "has_pck": false,
+  "affects_gameplay": true,
+  "min_game_version": "0.100.0"
+}

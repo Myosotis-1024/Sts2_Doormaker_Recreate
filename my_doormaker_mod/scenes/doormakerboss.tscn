@@ -1,0 +1,45 @@
+[gd_scene load_steps=6 format=3 uid="uid://cu6rxgjiwdmtn"]
+
+[ext_resource type="Texture2D" uid="uid://nb4ofimxo7xh" path="res://scenes/Door.png" id="1_fps0l"]
+[ext_resource type="Texture2D" uid="uid://7icf1nm7pxcv" path="res://scenes/Glare.png" id="2_dvag1"]
+[ext_resource type="Texture2D" uid="uid://bt0oqagjkuvct" path="res://scenes/Greed.png" id="3_jfjxk"]
+[ext_resource type="Texture2D" uid="uid://2c3nbx402dep" path="res://scenes/Hunger.png" id="4_ptxaw"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_u146i"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_fps0l")
+}],
+"loop": true,
+"name": &"door",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_dvag1")
+}],
+"loop": true,
+"name": &"glare",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("3_jfjxk")
+}],
+"loop": true,
+"name": &"greed",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("4_ptxaw")
+}],
+"loop": true,
+"name": &"hunger",
+"speed": 5.0
+}]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D"]
+sprite_frames = SubResource("SpriteFrames_u146i")
+animation = &"hunger"
